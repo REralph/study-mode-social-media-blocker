@@ -1,4 +1,4 @@
-# Study Mode for Firefox
+# Study Mode – Social Media Blocker (Firefox Extension)
 
 ![Firefox](https://img.shields.io/badge/Firefox-extension-FF7139?logo=firefoxbrowser&logoColor=white)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
@@ -41,7 +41,7 @@ doesn't turn into an hour.
 
 ## Try it
 
-1. Download `study-mode-1.0.0-unsigned.zip` from the [latest release](https://github.com/REralph/study-mode/releases/latest).
+1. Download `study-mode-1.0.0-unsigned.zip` from the [latest release](https://github.com/REralph/study-mode-social-media-blocker/releases/latest).
 2. In Firefox, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…** and pick the zip.
 
 Temporary add-ons are removed when Firefox closes. To keep it, sign it for free as an *unlisted* add-on with an
